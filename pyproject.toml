@@ -1,0 +1,25 @@
+[project]
+name = "bill-extractor"
+version = "0.1.0"
+description = "Συμπλήρωση φόρμας από λογαριασμό ρεύματος με γλωσσικό μοντέλο"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=2.22.0",
+    "fastapi[standard]>=0.168.1",
+    "pillow>=13.0.0",
+    "pydantic-settings>=2.16.4",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]

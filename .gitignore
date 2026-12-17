@@ -1,0 +1,22 @@
+# Μυστικά
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Τοπική βάση δεδομένων
+*.db
+
+# Πραγματικοί λογαριασμοί (προσωπικά δεδομένα)
+samples/*
+!samples/.gitkeep
+
+# Αποτελέσματα με προσωπικά δεδομένα και προσωπικές σημειώσεις
+results/
+paradosi/
+paradosi.zip
+ekpaideusi/
